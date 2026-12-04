@@ -2,8 +2,10 @@
 avd_instances/
 logs/
 
-# Built macOS app & compiled binaries (rebuild via scripts/build_app.sh)
+# Built macOS app, DMG & compiled binaries (rebuild via scripts/build_app.sh & scripts/build_dmg.sh)
 app/MuMuClone.app/
+dist/
+*.dmg
 tools/libmumu_kbd_fix.dylib
 tools/*.class
 
