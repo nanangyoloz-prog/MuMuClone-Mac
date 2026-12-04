@@ -1,0 +1,295 @@
+{
+  "schema_version": 2,
+  "devices": [
+    {
+      "id": "xiaomi_14",
+      "label": "Xiaomi 14",
+      "brand": "Xiaomi",
+      "manufacturer": "Xiaomi",
+      "model": "23127PN0CG",
+      "device": "houji",
+      "product": "houji_global",
+      "hardware": "qcom",
+      "build_id": "SKQ1.220617.001",
+      "fingerprint": "Xiaomi/houji_global/houji:12/SKQ1.220617.001/V13.0.9.0.SNCMIXM:user/release-keys",
+      "build_ids": {
+        "31": "SKQ1.220617.001",
+        "32": "SQ3A.220705.004",
+        "33": "TKQ1.221114.001",
+        "34": "UKQ1.231003.002"
+      },
+      "fingerprints": {
+        "31": "Xiaomi/houji_global/houji:12/SKQ1.220617.001/V13.0.9.0.SNCMIXM:user/release-keys",
+        "32": "Xiaomi/houji_global/houji:12/SQ3A.220705.004/V13.2.4.0.SNCMIXM:user/release-keys",
+        "33": "Xiaomi/houji_global/houji:13/TKQ1.221114.001/V14.0.8.0.TNCMIXM:user/release-keys",
+        "34": "Xiaomi/houji_global/houji:14/UKQ1.231003.002/V816.0.9.0.UNCMIXM:user/release-keys"
+      },
+      "android_version": "12",
+      "sdk_int": 31,
+      "screen": { "width": 1200, "height": 2670, "density": 480 },
+      "mac_oui_prefixes": ["04:D1:3A", "28:E3:1F", "64:09:80"],
+      "tac_prefix": "86123406"
+    },
+    {
+      "id": "redmi_note_13_pro",
+      "label": "Redmi Note 13 Pro",
+      "brand": "Redmi",
+      "manufacturer": "Xiaomi",
+      "model": "2312DRA50G",
+      "device": "garnet",
+      "product": "garnet_global",
+      "hardware": "qcom",
+      "build_id": "SKQ1.220617.001",
+      "fingerprint": "Redmi/garnet_global/garnet:12/SKQ1.220617.001/V13.0.5.0.SNRMIXM:user/release-keys",
+      "build_ids": {
+        "31": "SKQ1.220617.001",
+        "32": "SQ3A.220705.004",
+        "33": "TKQ1.221114.001",
+        "34": "UKQ1.231003.002"
+      },
+      "fingerprints": {
+        "31": "Redmi/garnet_global/garnet:12/SKQ1.220617.001/V13.0.5.0.SNRMIXM:user/release-keys",
+        "32": "Redmi/garnet_global/garnet:12/SQ3A.220705.004/V13.2.2.0.SNRMIXM:user/release-keys",
+        "33": "Redmi/garnet_global/garnet:13/TKQ1.221114.001/V14.0.6.0.TNRMIXM:user/release-keys",
+        "34": "Redmi/garnet_global/garnet:14/UKQ1.231003.002/V816.0.4.0.UNRMIXM:user/release-keys"
+      },
+      "android_version": "12",
+      "sdk_int": 31,
+      "screen": { "width": 1220, "height": 2712, "density": 440 },
+      "mac_oui_prefixes": ["14:F6:5A", "50:64:2B", "78:11:DC"],
+      "tac_prefix": "86485206"
+    },
+    {
+      "id": "poco_f6",
+      "label": "POCO F6",
+      "brand": "POCO",
+      "manufacturer": "Xiaomi",
+      "model": "24069PC21G",
+      "device": "peridot",
+      "product": "peridot_global",
+      "hardware": "qcom",
+      "build_id": "SKQ1.220617.001",
+      "fingerprint": "POCO/peridot_global/peridot:12/SKQ1.220617.001/V13.0.4.0.SNPMIXM:user/release-keys",
+      "build_ids": {
+        "31": "SKQ1.220617.001",
+        "32": "SQ3A.220705.004",
+        "33": "TKQ1.221114.001",
+        "34": "UKQ1.240116.001"
+      },
+      "fingerprints": {
+        "31": "POCO/peridot_global/peridot:12/SKQ1.220617.001/V13.0.4.0.SNPMIXM:user/release-keys",
+        "32": "POCO/peridot_global/peridot:12/SQ3A.220705.004/V13.2.1.0.SNPMIXM:user/release-keys",
+        "33": "POCO/peridot_global/peridot:13/TKQ1.221114.001/V14.0.5.0.TNPMIXM:user/release-keys",
+        "34": "POCO/peridot_global/peridot:14/UKQ1.240116.001/OS1.0.5.0.UNPMIXM:user/release-keys"
+      },
+      "android_version": "12",
+      "sdk_int": 31,
+      "screen": { "width": 1220, "height": 2712, "density": 440 },
+      "mac_oui_prefixes": ["34:CE:00", "7C:1C:68", "9C:99:A0"],
+      "tac_prefix": "86789106"
+    },
+    {
+      "id": "poco_x6_pro",
+      "label": "POCO X6 Pro",
+      "brand": "POCO",
+      "manufacturer": "Xiaomi",
+      "model": "2311DRK48G",
+      "device": "duchamp",
+      "product": "duchamp_global",
+      "hardware": "mt6897",
+      "build_id": "SP1A.210812.016",
+      "fingerprint": "POCO/duchamp_global/duchamp:12/SP1A.210812.016/V13.0.7.0.SNLMIXM:user/release-keys",
+      "build_ids": {
+        "31": "SP1A.210812.016",
+        "32": "SQ3A.220705.004",
+        "33": "TP1A.220905.001",
+        "34": "UP1A.230905.011"
+      },
+      "fingerprints": {
+        "31": "POCO/duchamp_global/duchamp:12/SP1A.210812.016/V13.0.7.0.SNLMIXM:user/release-keys",
+        "32": "POCO/duchamp_global/duchamp:12/SQ3A.220705.004/V13.2.3.0.SNLMIXM:user/release-keys",
+        "33": "POCO/duchamp_global/duchamp:13/TP1A.220905.001/V14.0.8.0.TNLMIXM:user/release-keys",
+        "34": "POCO/duchamp_global/duchamp:14/UP1A.230905.011/OS1.0.9.0.UNLMIXM:user/release-keys"
+      },
+      "android_version": "12",
+      "sdk_int": 31,
+      "screen": { "width": 1220, "height": 2712, "density": 440 },
+      "mac_oui_prefixes": ["4C:49:E3", "84:F3:EB", "A4:50:46"],
+      "tac_prefix": "86541206"
+    },
+    {
+      "id": "samsung_galaxy_s24",
+      "label": "Samsung Galaxy S24",
+      "brand": "samsung",
+      "manufacturer": "samsung",
+      "model": "SM-S921B",
+      "device": "e1s",
+      "product": "e1sxxx",
+      "hardware": "s5e9945",
+      "build_id": "SP1A.210812.016",
+      "fingerprint": "samsung/e1sxxx/e1s:12/SP1A.210812.016/S921BXXU1AVFE:user/release-keys",
+      "build_ids": {
+        "31": "SP1A.210812.016",
+        "32": "SQ3A.220705.004",
+        "33": "TP1A.220624.014",
+        "34": "UP1A.231005.007"
+      },
+      "fingerprints": {
+        "31": "samsung/e1sxxx/e1s:12/SP1A.210812.016/S921BXXU1AVFE:user/release-keys",
+        "32": "samsung/e1sxxx/e1s:12/SQ3A.220705.004/S921BXXU2AVH1:user/release-keys",
+        "33": "samsung/e1sxxx/e1s:13/TP1A.220624.014/S921BXXU2BWK2:user/release-keys",
+        "34": "samsung/e1sxxx/e1s:14/UP1A.231005.007/S921BXXU3AXFE:user/release-keys"
+      },
+      "android_version": "12",
+      "sdk_int": 31,
+      "screen": { "width": 1080, "height": 2340, "density": 420 },
+      "mac_oui_prefixes": ["00:16:32", "38:01:97", "CC:07:AB"],
+      "tac_prefix": "35284911"
+    },
+    {
+      "id": "samsung_galaxy_a55",
+      "label": "Samsung Galaxy A55 5G",
+      "brand": "samsung",
+      "manufacturer": "samsung",
+      "model": "SM-A556E",
+      "device": "a55x",
+      "product": "a55xnsxx",
+      "hardware": "s5e8845",
+      "build_id": "SP1A.210812.016",
+      "fingerprint": "samsung/a55xnsxx/a55x:12/SP1A.210812.016/A556EXXU1AVG1:user/release-keys",
+      "build_ids": {
+        "31": "SP1A.210812.016",
+        "32": "SQ3A.220705.004",
+        "33": "TP1A.220624.014",
+        "34": "UP1A.231005.007"
+      },
+      "fingerprints": {
+        "31": "samsung/a55xnsxx/a55x:12/SP1A.210812.016/A556EXXU1AVG1:user/release-keys",
+        "32": "samsung/a55xnsxx/a55x:12/SQ3A.220705.004/A556EXXU2AVJ2:user/release-keys",
+        "33": "samsung/a55xnsxx/a55x:13/TP1A.220624.014/A556EXXU3BWL1:user/release-keys",
+        "34": "samsung/a55xnsxx/a55x:14/UP1A.231005.007/A556EXXU4AXG1:user/release-keys"
+      },
+      "android_version": "12",
+      "sdk_int": 31,
+      "screen": { "width": 1080, "height": 2340, "density": 420 },
+      "mac_oui_prefixes": ["18:3A:2D", "5C:3C:27", "D0:22:BE"],
+      "tac_prefix": "35691244"
+    },
+    {
+      "id": "oneplus_12",
+      "label": "OnePlus 12",
+      "brand": "OnePlus",
+      "manufacturer": "OnePlus",
+      "model": "CPH2581",
+      "device": "OP5929L1",
+      "product": "CPH2581",
+      "hardware": "qcom",
+      "build_id": "SKQ1.211113.001",
+      "fingerprint": "OnePlus/CPH2581/OP5929L1:12/SKQ1.211113.001/R.12a2c40_1-2:user/release-keys",
+      "build_ids": {
+        "31": "SKQ1.211113.001",
+        "32": "SQ3A.220705.004",
+        "33": "TP1A.220905.001",
+        "34": "UKQ1.230924.001"
+      },
+      "fingerprints": {
+        "31": "OnePlus/CPH2581/OP5929L1:12/SKQ1.211113.001/R.12a2c40_1-2:user/release-keys",
+        "32": "OnePlus/CPH2581/OP5929L1:12/SQ3A.220705.004/S.12c4e10_1-1:user/release-keys",
+        "33": "OnePlus/CPH2581/OP5929L1:13/TP1A.220905.001/T.14f1b20_1-1:user/release-keys",
+        "34": "OnePlus/CPH2581/OP5929L1:14/UKQ1.230924.001/U.16a2c40_1-2:user/release-keys"
+      },
+      "android_version": "12",
+      "sdk_int": 31,
+      "screen": { "width": 1440, "height": 3168, "density": 560 },
+      "mac_oui_prefixes": ["10:2A:B3", "64:A2:F9", "94:65:2D"],
+      "tac_prefix": "86310906"
+    },
+    {
+      "id": "oneplus_nord_4",
+      "label": "OnePlus Nord 4",
+      "brand": "OnePlus",
+      "manufacturer": "OnePlus",
+      "model": "CPH2663",
+      "device": "OP5CF9L1",
+      "product": "CPH2663",
+      "hardware": "qcom",
+      "build_id": "SKQ1.211113.001",
+      "fingerprint": "OnePlus/CPH2663/OP5CF9L1:12/SKQ1.211113.001/R.121e7b0_1-1:user/release-keys",
+      "build_ids": {
+        "31": "SKQ1.211113.001",
+        "32": "SQ3A.220705.004",
+        "33": "TP1A.220905.001",
+        "34": "UKQ1.230924.001"
+      },
+      "fingerprints": {
+        "31": "OnePlus/CPH2663/OP5CF9L1:12/SKQ1.211113.001/R.121e7b0_1-1:user/release-keys",
+        "32": "OnePlus/CPH2663/OP5CF9L1:12/SQ3A.220705.004/S.12d1a30_1-1:user/release-keys",
+        "33": "OnePlus/CPH2663/OP5CF9L1:13/TP1A.220905.001/T.14b8c10_1-1:user/release-keys",
+        "34": "OnePlus/CPH2663/OP5CF9L1:14/UKQ1.230924.001/U.181e7b0_1-1:user/release-keys"
+      },
+      "android_version": "12",
+      "sdk_int": 31,
+      "screen": { "width": 1240, "height": 2772, "density": 450 },
+      "mac_oui_prefixes": ["2C:26:17", "6C:C7:EC", "C0:EE:FB"],
+      "tac_prefix": "86942006"
+    },
+    {
+      "id": "oppo_find_x7",
+      "label": "OPPO Find X7",
+      "brand": "OPPO",
+      "manufacturer": "OPPO",
+      "model": "PHZ110",
+      "device": "OP5961L1",
+      "product": "PHZ110",
+      "hardware": "mt6989",
+      "build_id": "SP1A.210812.016",
+      "fingerprint": "OPPO/PHZ110/OP5961L1:12/SP1A.210812.016/R.12b7a21_1-1:user/release-keys",
+      "build_ids": {
+        "31": "SP1A.210812.016",
+        "32": "SQ3A.220705.004",
+        "33": "TP1A.220905.001",
+        "34": "UP1A.231005.007"
+      },
+      "fingerprints": {
+        "31": "OPPO/PHZ110/OP5961L1:12/SP1A.210812.016/R.12b7a21_1-1:user/release-keys",
+        "32": "OPPO/PHZ110/OP5961L1:12/SQ3A.220705.004/S.12f1c05_1-1:user/release-keys",
+        "33": "OPPO/PHZ110/OP5961L1:13/TP1A.220905.001/T.13a4e10_1-1:user/release-keys",
+        "34": "OPPO/PHZ110/OP5961L1:14/UP1A.231005.007/U.14b7a21_1-1:user/release-keys"
+      },
+      "android_version": "12",
+      "sdk_int": 31,
+      "screen": { "width": 1264, "height": 2780, "density": 480 },
+      "mac_oui_prefixes": ["1C:77:F6", "68:3E:34", "A4:3D:78"],
+      "tac_prefix": "86248806"
+    },
+    {
+      "id": "oppo_reno11_pro",
+      "label": "OPPO Reno11 Pro",
+      "brand": "OPPO",
+      "manufacturer": "OPPO",
+      "model": "CPH2607",
+      "device": "OP5AB9L1",
+      "product": "CPH2607",
+      "hardware": "mt6896",
+      "build_id": "SP1A.210812.016",
+      "fingerprint": "OPPO/CPH2607/OP5AB9L1:12/SP1A.210812.016/R.129c210_1-2:user/release-keys",
+      "build_ids": {
+        "31": "SP1A.210812.016",
+        "32": "SQ3A.220705.004",
+        "33": "TP1A.220905.001",
+        "34": "UP1A.231005.007"
+      },
+      "fingerprints": {
+        "31": "OPPO/CPH2607/OP5AB9L1:12/SP1A.210812.016/R.129c210_1-2:user/release-keys",
+        "32": "OPPO/CPH2607/OP5AB9L1:12/SQ3A.220705.004/S.12b8a42_1-1:user/release-keys",
+        "33": "OPPO/CPH2607/OP5AB9L1:13/TP1A.220905.001/T.13e4d12_1-1:user/release-keys",
+        "34": "OPPO/CPH2607/OP5AB9L1:14/UP1A.231005.007/U.159c210_1-2:user/release-keys"
+      },
+      "android_version": "12",
+      "sdk_int": 31,
+      "screen": { "width": 1080, "height": 2412, "density": 420 },
+      "mac_oui_prefixes": ["38:A4:ED", "74:23:44", "BC:92:6B"],
+      "tac_prefix": "86673106"
+    }
+  ]
+}

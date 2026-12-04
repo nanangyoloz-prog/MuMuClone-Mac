@@ -1,0 +1,55 @@
+{
+  "hypervisor": "Hypervisor.framework",
+  "gpu_fallback_mode": "angle_indirect",
+  "default_preset": "lite",
+  "presets": {
+    "ultra_lite": {
+      "label": "Ultra Lite",
+      "description": "Minimum resource usage for 3+ concurrent instances (720p, 2 cores, 1.5 GB RAM).",
+      "cpu_cores": 2,
+      "ram_mb": 1536,
+      "heap_mb": 256,
+      "width": 720,
+      "height": 1280,
+      "dpi": 240,
+      "gpu_mode": "host",
+      "no_audio": true,
+      "no_boot_anim": true,
+      "disable_animations": true,
+      "disable_unused_sensors": true,
+      "disk_data_mb": 4096
+    },
+    "lite": {
+      "label": "Lite",
+      "description": "Recommended default for smooth Apple Silicon multi-instance (720p, 2 cores, 2 GB RAM).",
+      "cpu_cores": 2,
+      "ram_mb": 2048,
+      "heap_mb": 384,
+      "width": 720,
+      "height": 1280,
+      "dpi": 320,
+      "gpu_mode": "host",
+      "no_audio": true,
+      "no_boot_anim": true,
+      "disable_animations": true,
+      "disable_unused_sensors": true,
+      "disk_data_mb": 6144
+    },
+    "balanced": {
+      "label": "Balanced",
+      "description": "Higher resolution and memory for primary instance (1080p, 4 cores, 4 GB RAM).",
+      "cpu_cores": 4,
+      "ram_mb": 4096,
+      "heap_mb": 512,
+      "width": 1080,
+      "height": 2400,
+      "dpi": 420,
+      "gpu_mode": "host",
+      "no_audio": false,
+      "no_boot_anim": true,
+      "disable_animations": false,
+      "disable_unused_sensors": false,
+      "disk_data_mb": 8192
+    }
+  }
+}

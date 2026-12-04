@@ -1,0 +1,207 @@
+{
+  "schema_version": "1.0",
+  "target_android_version": "12",
+  "target_sdk": 31,
+  "profiles": [
+    {
+      "id": "pixel_6",
+      "display_name": "Google Pixel 6",
+      "mac_oui": "3C:28:6D",
+      "props": {
+        "ro.product.brand": "google",
+        "ro.product.manufacturer": "Google",
+        "ro.product.model": "Pixel 6",
+        "ro.product.device": "oriole",
+        "ro.product.name": "oriole",
+        "ro.build.id": "SQ3A.220705.004",
+        "ro.build.version.incremental": "8836240",
+        "ro.build.version.release": "12",
+        "ro.build.version.security_patch": "2022-07-05",
+        "ro.build.type": "user",
+        "ro.build.tags": "release-keys",
+        "ro.board.platform": "gs101",
+        "ro.build.fingerprint": "google/oriole/oriole:12/SQ3A.220705.004/8836240:user/release-keys"
+      }
+    },
+    {
+      "id": "pixel_6_pro",
+      "display_name": "Google Pixel 6 Pro",
+      "mac_oui": "D8:6C:63",
+      "props": {
+        "ro.product.brand": "google",
+        "ro.product.manufacturer": "Google",
+        "ro.product.model": "Pixel 6 Pro",
+        "ro.product.device": "raven",
+        "ro.product.name": "raven",
+        "ro.build.id": "SP2A.220505.002",
+        "ro.build.version.incremental": "8353555",
+        "ro.build.version.release": "12",
+        "ro.build.version.security_patch": "2022-05-05",
+        "ro.build.type": "user",
+        "ro.build.tags": "release-keys",
+        "ro.board.platform": "gs101",
+        "ro.build.fingerprint": "google/raven/raven:12/SP2A.220505.002/8353555:user/release-keys"
+      }
+    },
+    {
+      "id": "samsung_s22_ultra",
+      "display_name": "Samsung Galaxy S22 Ultra",
+      "mac_oui": "BC:72:B1",
+      "props": {
+        "ro.product.brand": "samsung",
+        "ro.product.manufacturer": "samsung",
+        "ro.product.model": "SM-S908B",
+        "ro.product.device": "b0s",
+        "ro.product.name": "b0sxxx",
+        "ro.build.id": "SP1A.210812.016",
+        "ro.build.version.incremental": "S908BXXU2AVG6",
+        "ro.build.version.release": "12",
+        "ro.build.version.security_patch": "2022-07-01",
+        "ro.build.type": "user",
+        "ro.build.tags": "release-keys",
+        "ro.board.platform": "s5e9925",
+        "ro.build.fingerprint": "samsung/b0sxxx/b0s:12/SP1A.210812.016/S908BXXU2AVG6:user/release-keys"
+      }
+    },
+    {
+      "id": "samsung_s21_5g",
+      "display_name": "Samsung Galaxy S21 5G",
+      "mac_oui": "8C:F5:A3",
+      "props": {
+        "ro.product.brand": "samsung",
+        "ro.product.manufacturer": "samsung",
+        "ro.product.model": "SM-G991B",
+        "ro.product.device": "o1s",
+        "ro.product.name": "o1sxxx",
+        "ro.build.id": "SP1A.210812.016",
+        "ro.build.version.incremental": "G991BXXU5CVEB",
+        "ro.build.version.release": "12",
+        "ro.build.version.security_patch": "2022-06-01",
+        "ro.build.type": "user",
+        "ro.build.tags": "release-keys",
+        "ro.board.platform": "exynos2100",
+        "ro.build.fingerprint": "samsung/o1sxxx/o1s:12/SP1A.210812.016/G991BXXU5CVEB:user/release-keys"
+      }
+    },
+    {
+      "id": "samsung_a53_5g",
+      "display_name": "Samsung Galaxy A53 5G",
+      "mac_oui": "50:01:BB",
+      "props": {
+        "ro.product.brand": "samsung",
+        "ro.product.manufacturer": "samsung",
+        "ro.product.model": "SM-A536E",
+        "ro.product.device": "a53x",
+        "ro.product.name": "a53xnsxx",
+        "ro.build.id": "SP1A.210812.016",
+        "ro.build.version.incremental": "A536EXXU2AVF2",
+        "ro.build.version.release": "12",
+        "ro.build.version.security_patch": "2022-06-01",
+        "ro.build.type": "user",
+        "ro.build.tags": "release-keys",
+        "ro.board.platform": "s5e8825",
+        "ro.build.fingerprint": "samsung/a53xnsxx/a53x:12/SP1A.210812.016/A536EXXU2AVF2:user/release-keys"
+      }
+    },
+    {
+      "id": "xiaomi_12",
+      "display_name": "Xiaomi 12",
+      "mac_oui": "64:CC:2E",
+      "props": {
+        "ro.product.brand": "Xiaomi",
+        "ro.product.manufacturer": "Xiaomi",
+        "ro.product.model": "2201123G",
+        "ro.product.device": "cupid",
+        "ro.product.name": "cupid_global",
+        "ro.build.id": "SKQ1.211006.001",
+        "ro.build.version.incremental": "V13.0.18.0.SLCMIXM",
+        "ro.build.version.release": "12",
+        "ro.build.version.security_patch": "2022-06-01",
+        "ro.build.type": "user",
+        "ro.build.tags": "release-keys",
+        "ro.board.platform": "taro",
+        "ro.build.fingerprint": "Xiaomi/cupid_global/cupid:12/SKQ1.211006.001/V13.0.18.0.SLCMIXM:user/release-keys"
+      }
+    },
+    {
+      "id": "poco_f4",
+      "display_name": "POCO F4",
+      "mac_oui": "34:CE:00",
+      "props": {
+        "ro.product.brand": "POCO",
+        "ro.product.manufacturer": "Xiaomi",
+        "ro.product.model": "22021211RG",
+        "ro.product.device": "munch",
+        "ro.product.name": "munch_global",
+        "ro.build.id": "SKQ1.211006.001",
+        "ro.build.version.incremental": "V13.0.5.0.SLMMIXM",
+        "ro.build.version.release": "12",
+        "ro.build.version.security_patch": "2022-06-01",
+        "ro.build.type": "user",
+        "ro.build.tags": "release-keys",
+        "ro.board.platform": "kona",
+        "ro.build.fingerprint": "POCO/munch_global/munch:12/SKQ1.211006.001/V13.0.5.0.SLMMIXM:user/release-keys"
+      }
+    },
+    {
+      "id": "oneplus_10_pro",
+      "display_name": "OnePlus 10 Pro",
+      "mac_oui": "AC:C1:EE",
+      "props": {
+        "ro.product.brand": "OnePlus",
+        "ro.product.manufacturer": "OnePlus",
+        "ro.product.model": "NE2213",
+        "ro.product.device": "OP516FL1",
+        "ro.product.name": "NE2213EEA",
+        "ro.build.id": "SKQ1.211113.001",
+        "ro.build.version.incremental": "Q.202206082208",
+        "ro.build.version.release": "12",
+        "ro.build.version.security_patch": "2022-06-05",
+        "ro.build.type": "user",
+        "ro.build.tags": "release-keys",
+        "ro.board.platform": "taro",
+        "ro.build.fingerprint": "OnePlus/NE2213EEA/OP516FL1:12/SKQ1.211113.001/Q.202206082208:user/release-keys"
+      }
+    },
+    {
+      "id": "asus_rog_phone_5",
+      "display_name": "ASUS ROG Phone 5",
+      "mac_oui": "04:D4:C4",
+      "props": {
+        "ro.product.brand": "asus",
+        "ro.product.manufacturer": "asus",
+        "ro.product.model": "ASUS_I005DA",
+        "ro.product.device": "ASUS_I005_1",
+        "ro.product.name": "WW_I005D",
+        "ro.build.id": "SKQ1.210821.001",
+        "ro.build.version.incremental": "31.0810.1226.104",
+        "ro.build.version.release": "12",
+        "ro.build.version.security_patch": "2022-05-05",
+        "ro.build.type": "user",
+        "ro.build.tags": "release-keys",
+        "ro.board.platform": "lahaina",
+        "ro.build.fingerprint": "asus/WW_I005D/ASUS_I005_1:12/SKQ1.210821.001/31.0810.1226.104:user/release-keys"
+      }
+    },
+    {
+      "id": "oppo_find_x5_pro",
+      "display_name": "OPPO Find X5 Pro",
+      "mac_oui": "A4:3B:FA",
+      "props": {
+        "ro.product.brand": "OPPO",
+        "ro.product.manufacturer": "OPPO",
+        "ro.product.model": "CPH2305",
+        "ro.product.device": "OP535DL1",
+        "ro.product.name": "CPH2305EEA",
+        "ro.build.id": "SKQ1.211113.001",
+        "ro.build.version.incremental": "R.202206150142",
+        "ro.build.version.release": "12",
+        "ro.build.version.security_patch": "2022-06-05",
+        "ro.build.type": "user",
+        "ro.build.tags": "release-keys",
+        "ro.board.platform": "taro",
+        "ro.build.fingerprint": "OPPO/CPH2305EEA/OP535DL1:12/SKQ1.211113.001/R.202206150142:user/release-keys"
+      }
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+# Large runtime AVD images & user data (2.3+ GB)
+avd_instances/
+logs/
+
+# Built macOS app & compiled binaries (rebuild via scripts/build_app.sh)
+app/MuMuClone.app/
+tools/libmumu_kbd_fix.dylib
+tools/*.class
+
+# Python & macOS junk
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
